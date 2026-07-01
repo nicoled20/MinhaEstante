@@ -1,0 +1,5 @@
+O Hobbit;J.R.R Tolkien;336;LIDO;C:\Users\Nicole\Downloads\91zdxRRvabL._UF1000,1000_QL80_.jpg;Lidos 2026
+Histórias Extraordinárias;Edgar Allan Poe;164;LENDO;C:\Users\Nicole\Downloads\edgar.jpg;Nenhuma
+A Hora da Estrela;Clarice Lispector;88;LENDO;C:\Users\Nicole\Downloads\clarice.jpg;Nenhuma
+O Ladrão de Raios;Rick Riordan;352;LIDO;C:\Users\Nicole\Downloads\percy.jpg;Lidos 2026
+Um Estudo em Vermelho;Arthur Conan Doyle;130;LENDO;C:\Users\Nicole\Downloads\sherlock.jpg;Nenhuma
